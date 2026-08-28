@@ -1,0 +1,42 @@
+body {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("./leao.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.caixa {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 40%;
+    width: 30%;
+    background-color: rgba(0, 75, 155, 0.5);
+    border-radius: 10px;
+
+}
+
+.caixa p {
+
+    color: aliceblue;
+    font-size: 40px;
+
+}
+
+#btn {
+
+    z-index: 8;
+    background-color: antiquewhite;
+    border: 0;
+    padding: 5px;
+    cursor: pointer;
+    
+
+}
